@@ -1,4 +1,4 @@
-# SNAP – ServiceNow Autoprovisioning Portal
+# SNAP – ServiceNow AutoProvisioning Portal
 
 > Status: concept. The design and the first stories are being prepared; nothing is built yet.
 
