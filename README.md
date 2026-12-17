@@ -69,5 +69,5 @@ tracked in the CMDB and priced.
 
 ## Contributing
 
-Read the [common rules of FabricSM Lab](https://github.com/fabricsm-lab) first. The
+Read the [common rules of FabricSM Lab](https://github.com/fabricsm-lab#contributing) first. The
 `CONTRIBUTING.md` of this repository will follow when the development starts.
